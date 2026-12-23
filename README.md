@@ -54,7 +54,7 @@ Size      Risk  Category     Title         Path
 ### From source
 
 ```bash
-git clone https://github.com/<your-name>/devcleaner.git
+git clone https://github.com/XiaoLiu-Builder/devcleaner.git
 cd devcleaner
 pip install -e .
 ```
