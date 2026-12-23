@@ -1,0 +1,3 @@
+# devcleaner has zero hard dependencies and runs on the Python standard library.
+# Optional: install rich for colored table output.
+# rich>=13.0
